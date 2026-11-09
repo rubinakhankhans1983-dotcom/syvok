@@ -1,0 +1,11 @@
+# Syvok — robots.txt
+# PLACEHOLDER DOMAIN in the Sitemap line — replace syvok.netlify.app with
+# the real site URL after deploy (see sitemap.xml).
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /server.js
+Disallow: /package.json
+
+Sitemap: https://syvok.netlify.app/sitemap.xml

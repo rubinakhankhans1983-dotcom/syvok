@@ -1,0 +1,27 @@
+# Syvok — Netlify configuration
+#
+# Publish: this folder (the static one-page site, index.html at the root).
+# Functions: netlify/functions — the contact form handler.
+# Deploy with the Netlify CLI (`netlify deploy --prod`) or a connected Git
+# repo. Plain drag-and-drop deploys static files only — the function will
+# NOT be deployed that way.
+#
+# Environment variables (set in the Netlify dashboard — Site settings →
+# Environment variables — NOT in a file):
+#   GMAIL_USER, GMAIL_APP_PASSWORD, MAIL_TO
+# See DEPLOY.md for the full steps.
+
+[build]
+  publish = "."
+
+# The form posts to /api/contact. Rewrite it (same domain, status 200 — not
+# a redirect) to the function, so the submit stays same-origin and the
+# site's form code needs no change.
+[[redirects]]
+  from = "/api/contact"
+  to = "/.netlify/functions/contact"
+  status = 200
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"

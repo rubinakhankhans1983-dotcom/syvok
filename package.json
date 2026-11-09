@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.21.2","nodemailer":"^6.9.16"},"description":"Syvok one-page website + inquiry form backend (Gmail SMTP, App Password)","engines":{"node":">=18"},"main":"server.js","name":"syvok-site","private":true,"scripts":{"start":"node server.js","test-mail":"node server.js --test-mail"},"version":"1.0.0"}

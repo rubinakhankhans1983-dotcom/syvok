@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!--
+    PLACEHOLDER DOMAIN — replace syvok.netlify.app with the real site URL
+    after deploy (the Netlify-assigned URL, or the custom domain if one is
+    connected). The site is a single page, so there is only one URL here.
+    When the domain changes, update this file AND robots.txt AND the
+    og:image / canonical / JSON-LD URLs (currently relative "/").
+  -->
+  <url>
+    <loc>https://syvok.netlify.app/</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
