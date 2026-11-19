@@ -5,6 +5,6 @@
 /* SYVOK hero center logo */
 .hero-section::after{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:min(38vw,380px);height:min(38vw,380px);background:url(/images/syvok-logo.png?v=2) center/contain no-repeat;z-index:50;pointer-events:none;filter:drop-shadow(0 0 60px rgba(255,255,255,.15))}
 /* SYVOK footer giant text */
-.site-footer canvas{opacity:0!important}
-.site-footer::after{content:"SYVOK";position:absolute;bottom:-2vw;left:0;right:0;font-size:23vw;text-align:center;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.22);line-height:.78;pointer-events:none;z-index:1;font-weight:900;letter-spacing:-.02em;font-family:inherit}
-.site-footer .w-\[101\%\]{display:none!important}
+
+
+
